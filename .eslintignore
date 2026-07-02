@@ -1,0 +1,6 @@
+dist
+node_modules
+config
+*.d.ts
+*.config.js
+babel.config.js

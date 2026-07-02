@@ -1,0 +1,35 @@
+@import '../../assets/styleConfig.scss';
+
+.itemlist {
+  .itemlist-layout {
+    box-sizing: border-box;
+
+    .itemlist-loadmore {
+      box-sizing: border-box;
+      display: flex;
+      width: 100%;
+      align-items: center;
+      justify-content: center;
+      font-size: 24px;
+      padding: 44px;
+      color: #a8a8a8;
+      letter-spacing: 2px;
+
+      .itemlist-loadmore-icon {
+        margin-right: 10px;
+      }
+    }
+
+    .itemlist-nomore {
+      box-sizing: border-box;
+      display: flex;
+      width: 100%;
+      align-items: center;
+      justify-content: center;
+      font-size: 24px;
+      padding: 44px;
+      color: #a8a8a8;
+      letter-spacing: 2px;
+    }
+  }
+}

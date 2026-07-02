@@ -1,0 +1,29 @@
+@import '../assets/styleConfig.scss';
+
+.tabbar {
+  display: flex;
+  box-sizing: border-box;
+  justify-content: space-around;
+  align-items: center;
+  background-color: $custom-tabbar-background-color;
+
+  .tabbar_item {
+    display: flex;
+    box-sizing: border-box;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding-top: 10px;
+    padding-bottom: 4px;
+    flex: 1;
+
+    .tabbar_item_title {
+      font-size: 20px;
+      margin-top: 6px;
+    }
+  }
+
+  .tabbar_item_active {
+    color: $color-brand;
+  }
+}

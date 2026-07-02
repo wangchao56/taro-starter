@@ -1,0 +1,29 @@
+@import '../../assets/styleConfig.scss';
+
+.header {
+  display         : block;
+  width           : 100%;
+  box-sizing      : border-box;
+  background-color: $custom-header-background-color;
+
+  .title-bar {
+    display    : flex;
+    align-items: center;
+
+    .back {
+      padding-left: $custom-header-padding-left;
+      width       : 80px;
+      text-align  : center;
+    }
+
+    .content {
+      flex     : 1;
+      font-size: $custom-header-font-size;
+    }
+
+    .space {
+      padding-right: $custom-header-padding-right;
+      width        : 80px;
+    }
+  }
+}

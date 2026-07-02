@@ -1,0 +1,121 @@
+@import '../../../assets/styleConfig.scss';
+
+.single {
+  justify-content: flex-start;
+
+  .list-container-itemDefault,
+  .list-container-itemCustom {
+    width: 100%;
+  }
+}
+
+.double {
+  justify-content: space-between;
+
+  .list-container-itemDefault,
+  .list-container-itemCustom {
+    width: calc(50% - 10px);
+  }
+}
+
+.list-container {
+  box-sizing: border-box;
+  display: flex;
+  width: 100%;
+  padding: 20px;
+  flex-wrap: wrap;
+
+  .list-container-itemDefault {
+    overflow: hidden;
+    background-color: #ffffff;
+    display: flex;
+    align-items: center;
+    box-sizing: border-box;
+    border-radius: 22px;
+    padding: 22rpx;
+
+    .list-container-item-lefticon {
+      display: block;
+      margin-right: $custom-page-padding-right;
+    }
+
+    .list-container-item-button {
+      box-sizing: border-box;
+      flex: 1;
+      display: flex;
+      align-items: flex-start;
+      flex-direction: column;
+      justify-content: center;
+      padding-right: 60px;
+
+      .list-container-item-title {
+        flex: 1;
+        display: block;
+        font-size: 28px;
+      }
+
+      .list-container-item-description {
+        flex: 1;
+        display: block;
+        font-size: 24px;
+        margin-top: 10px;
+        text-align: justify;
+        text-justify: inter-character;
+      }
+    }
+
+    .list-container-item-righticon {
+      display: block;
+      margin-left: $custom-page-padding-left;
+      align-self: center;
+    }
+  }
+
+  .list-container-itemCustom {
+    overflow: hidden;
+    background-color: #ffffff;
+    align-items: center;
+    box-sizing: border-box;
+    border-radius: 22px;
+    margin-bottom: 22px;
+
+    .list-container-item-lefticon {
+      display: block;
+      margin-right: $custom-page-padding-right;
+    }
+
+    .list-container-item-button {
+      box-sizing: border-box;
+      display: flex;
+      align-items: flex-start;
+      flex-direction: column;
+      justify-content: center;
+      padding-right: 60px;
+
+      .list-container-item-title {
+        flex: 1;
+        display: block;
+        font-size: 28px;
+      }
+
+      .list-container-item-description {
+        flex: 1;
+        display: block;
+        font-size: 24px;
+        margin-top: 10px;
+        text-align: justify;
+        text-justify: inter-character;
+      }
+    }
+
+    .list-container-item-righticon {
+      display: block;
+      margin-left: $custom-page-padding-left;
+    }
+  }
+
+  .list-container-item:active {
+    color: rgba($color: $color-brand, $alpha: 0.6);
+    background-color: rgba($color: $color-brand, $alpha: 0.02);
+  }
+}
